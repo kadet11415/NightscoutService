@@ -293,7 +293,7 @@ extension NightscoutService: RemoteDataService {
         }
 
         let statuses = uploadPairs.map { (decision, automaticDoseDecision) in
-            return decision.deviceStatus(automaticDoseDecision: automaticDoseDecision)
+            return decision.deviceStatus(automaticDoseDecision: automaticDoseDecision).addingRemoteCommand(ProfileSwitchCommand.commandKey)
         }
 
         guard statuses.count > 0 else {

@@ -589,6 +589,9 @@
         }
       }
     },
+    "It changed after it was uploaded. Review it again and resend." : {
+      "comment" : "Remote profile switch error description: profile differs from the previewed one."
+    },
     "Missing OTP" : {
       "comment" : "Remote command error description: Missing OTP.",
       "localizations" : {
@@ -1022,6 +1025,15 @@
           }
         }
       }
+    },
+    "Profile '%1$@' not activated: %2$@" : {
+      "comment" : "Remote profile switch failure. (1: profile name, 2: reason)"
+    },
+    "Profile Switch" : {
+      "comment" : "The remote action name for Profile Switch"
+    },
+    "Profile switching is not available" : {
+      "comment" : "Remote profile switch error description: host cannot switch profiles."
     },
     "U" : {
       "comment" : "The remote action abbreviation for bolus units",
